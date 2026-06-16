@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Pavlova_dop/Pavlova_dop.vcxproj" Id="563d94a8-db04-4e23-950d-bef44edaad10" />
+</Solution>
